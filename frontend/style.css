@@ -1,3 +1,4 @@
+ 
 /* ===============================
    RESET (PRONTO)
 =============================== */
@@ -12,8 +13,19 @@
    🎯 DESAFIO 2 (CSS)
    👉 Criar variáveis de cor
 =============================== */
+
 :root {
     /* TODO: criar cores do projeto */
+    --primary-gradient: linear-gradient(135deg, #7F00FF 0%, #E100FF 100%);
+    --bg-color: #F8F9FE;
+    --container-bg: #FFFFFF;
+    --text-main: #2D3436;
+    --text-secondary: #636E72;
+    --border-color: #E6E9F0;
+    --active-card-bg: #F0F4FF;
+    --completed-green: #2ECC71;
+    --active-blue: #3498DB;
+    --total-black: #000000;
 }
 
 /* ===============================
@@ -24,6 +36,11 @@ body {
     display: flex;
     justify-content: center;
     padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #6c5cff, #8a2be2);
+    
 
     /* TODO: adicionar background bonito */
 }
@@ -35,6 +52,7 @@ body {
     width: 100%;
     max-width: 600px;
     padding: 20px;
+    
 }
 
 /* ===============================

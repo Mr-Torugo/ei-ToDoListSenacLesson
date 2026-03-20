@@ -15,57 +15,53 @@
 
 <body>
 
-<main class="container">
-
-    <!-- ===============================
-         HEADER (PRONTO)
-    =============================== -->
-    <header class="header">
-        <h1>Todo List</h1>
-        <p>Organize suas tarefas</p>
-    </header>
-
-
-    <!-- ===============================
-         DESAFIO 1 (HTML)
-         Aluno: deve montar os cards
-    =============================== -->
-    <section class="stats">
-
-        <!-- TODO: criar 3 cards -->
-        <!-- Dica: Total | Ativas | Completas -->
-
-    </section>
-
-
-    <!-- ===============================
-         ADD TASK (PRONTO)
-    =============================== -->
-    <section class="add-task">
-        <input type="text" placeholder="Nova tarefa...">
-        <button class="btn-add">Adicionar</button>
-    </section>
-
-
-    <!-- ===============================
-         FILTROS (PARCIAL)
-         Aluno: pode estilizar e melhorar
-    =============================== -->
-    <section class="filters">
-        <button class="filter active">Todas</button>
-        <button class="filter">Ativas</button>
-        <button class="filter">Completas</button>
-    </section>
-
-
-    <!-- ===============================
-        LISTA (PRONTA E VAZIA)
-    =============================== -->
-    <section class="tasks">
-        <!-- JS vai renderizar aqui -->
-    </section>
-
-</main>
+    <div class="container">
+        <header>
+            <h1>Todo List</h1>
+            <p>Organize suas tarefas de forma moderna e eficiente</p>
+        </header>
+    
+        <div class="stats-grid">
+            <div class="stat-card total">
+                <span>3</span>
+                <label>Total</label>
+            </div>
+            <div class="stat-card ativas">
+                <span>2</span>
+                <label>Ativas</label>
+            </div>
+            <div class="stat-card completas">
+                <span>1</span>
+                <label>Completas</label>
+            </div>
+        </div>
+    
+        <div class="input-group">
+            <input type="text" placeholder="Adicionar nova tarefa...">
+            <button class="btn-add">+ Adicionar</button>
+        </div>
+    
+        <div class="filters">
+            <button class="filter-btn todas active">Todas</button>
+            <button class="filter-btn ativas">Ativas</button>
+            <button class="filter-btn completas">Completas</button>
+        </div>
+    
+        <ul class="task-list">
+            <li class="task-item completed">
+                <div class="task-check"></div>
+                <div class="task-text">Criar uma todo list moderna</div>
+            </li>
+            <li class="task-item">
+                <div class="task-check"></div>
+                <div class="task-text">Adicionar animações suaves</div>
+            </li>
+            <li class="task-item">
+                <div class="task-check"></div>
+                <div class="task-text">Tornar o design responsivo</div>
+            </li>
+        </ul>
+    </div>
 
 <script src="script.js"></script>
 </body>
