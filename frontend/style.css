@@ -32,15 +32,14 @@
    BODY (PRONTO)
 =============================== */
 body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
     min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    padding: 40px 20px;
-    display: flex;
-    justify-content: center;
-    padding: 40px 20px;
-    background: linear-gradient(135deg, #6c5cff, #8a2be2);
-    
+    margin: 0;
+    color: var(--text-main);
 
     /* TODO: adicionar background bonito */
 }
@@ -50,8 +49,11 @@ body {
 =============================== */
 .container {
     width: 100%;
-    max-width: 600px;
-    padding: 20px;
+    max-width: 700px;
+    background: var(--container-bg);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.03);
     
 }
 
@@ -61,6 +63,7 @@ body {
 =============================== */
 .header {
     text-align: center;
+    margin-bottom: 30px;
 }
 
 /* ===============================
