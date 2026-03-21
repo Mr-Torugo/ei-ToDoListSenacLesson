@@ -1,21 +1,18 @@
- 
 /* ===============================
-   RESET (PRONTO)
+    RESET (PRONTO)
 =============================== */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Roboto Mono', monospace;
+    font-family: 'Poppins', sans-serif; /* Ajustado para Poppins como na imagem */
 }
 
 /* ===============================
-   🎯 DESAFIO 2 (CSS)
-   👉 Criar variáveis de cor
+    🎯 DESAFIO 2 (CSS)
+    👉 Criar variáveis de cor (PRONTO)
 =============================== */
-
 :root {
-    /* TODO: criar cores do projeto */
     --primary-gradient: linear-gradient(135deg, #7F00FF 0%, #E100FF 100%);
     --bg-color: #F8F9FE;
     --container-bg: #FFFFFF;
@@ -26,96 +23,216 @@
     --completed-green: #2ECC71;
     --active-blue: #3498DB;
     --total-black: #000000;
+
 }
 
 /* ===============================
-   BODY (PRONTO)
+    BODY (PRONTO)
 =============================== */
 body {
-    font-family: 'Poppins', sans-serif;
     background-color: var(--bg-color);
+    background-image: radial-gradient(circle at top right, #f1e6ff, transparent),
+                      radial-gradient(circle at bottom left, #e6eeff, transparent);
     display: flex;
     justify-content: center;
     align-items: center;
     min-height: 100vh;
     margin: 0;
     color: var(--text-main);
-
-    /* TODO: adicionar background bonito */
 }
 
 /* ===============================
-   CONTAINER (BASE PRONTA)
+    CONTAINER (BASE PRONTA)
 =============================== */
 .container {
-    width: 100%;
+    width: 95%;
     max-width: 700px;
     background: var(--container-bg);
     padding: 30px;
     border-radius: 20px;
-    box-shadow: 0 10px 40px rgba(0,0,0,0.03);
-    
+    box-shadow: 0 15px 50px rgba(0,0,0,0.05);
 }
 
 /* ===============================
-   🎯 DESAFIO 3 (CSS)
-   👉 Estilizar HEADER
+    🎯 DESAFIO 3 (CSS)
+    👉 Estilizar HEADER
 =============================== */
-.header {
+.header h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    background: var(--primary-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
     text-align: center;
+    margin-bottom: 5px;
+}
+
+.header p {
+    text-align: center;
+    color: var(--text-secondary);
+    font-size: 0.95rem;
     margin-bottom: 30px;
 }
 
 /* ===============================
-   🎯 DESAFIO 4 (CSS)
-   👉 Criar layout dos CARDS
+    🎯 DESAFIO 4 (CSS)
+    👉 Criar layout dos CARDS
 =============================== */
 .stats {
-    margin: 20px 0;
+    display: flex;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.stat-card {
+    flex: 1;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.stat-card:hover { transform: translateY(-3px); }
+
+.stat-card span {
+    display: block;
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+/* Cores dinâmicas dos cards */
+.stat-card.total span { color: var(--total-black); }
+.stat-card.ativas span { color: var(--active-blue); }
+.stat-card.completas span { color: var(--completed-green); }
+
+.stat-card label {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
 }
 
 /* ===============================
-   ADD TASK (BASE)
+    ADD TASK (ESTILIZADO)
 =============================== */
 .add-task {
     display: flex;
-    gap: 10px;
+    gap: 12px;
+    margin-bottom: 25px;
 }
 
 .add-task input {
     flex: 1;
-    padding: 10px;
+    padding: 14px 18px;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    outline: none;
+    background: #FBFBFF;
+    transition: border-color 0.3s;
 }
+
+.add-task input:focus { border-color: #7F00FF; }
 
 .btn-add {
+    background: var(--primary-gradient);
+    color: white;
+    border: none;
+    padding: 0 25px;
+    border-radius: 12px;
+    font-weight: 600;
     cursor: pointer;
+    transition: filter 0.2s;
 }
 
+.btn-add:hover { filter: brightness(1.1); }
+
 /* ===============================
-   🎯 DESAFIO 5 (CSS)
-   👉 Estilizar filtros
+    🎯 DESAFIO 5 (CSS)
+    👉 Estilizar filtros
 =============================== */
 .filters {
-    margin: 20px 0;
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.filter-btn {
+    padding: 10px 20px;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    background: white;
+    cursor: pointer;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    transition: all 0.3s;
+}
+
+.filter-btn.active {
+    background: var(--primary-gradient);
+    color: white;
+    border-color: transparent;
+    font-weight: 600;
 }
 
 /* ===============================
-   🎯 DESAFIO 6 (CSS)
-   👉 Estilizar tarefas
+    🎯 DESAFIO 6 (CSS)
+    👉 Estilizar tarefas
 =============================== */
 .tasks {
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 12px;
 }
 
 .task {
-    padding: 10px;
-    border: 1px solid #ccc;
+    padding: 16px;
+    background: white;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.task:hover {
+    transform: translateX(5px);
+    border-color: #D1D8E0;
+}
+
+.task .circle {
+    width: 20px;
+    height: 20px;
+    border: 2px solid var(--border-color);
+    border-radius: 50%;
+    flex-shrink: 0;
 }
 
 /* Classe importante (JS usa!) */
-.completed {
+.task.completed {
+    background: var(--active-card-bg);
+    border-color: #D1DFFF;
+}
+
+.task.completed .circle {
+    background: var(--primary-gradient);
+    border-color: transparent;
+    position: relative;
+}
+
+.task.completed .circle::after {
+    content: '✓';
+    color: white;
+    font-size: 12px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.task.completed span {
     text-decoration: line-through;
-    opacity: 0.6;
+    color: var(--text-secondary);
+    opacity: 0.7;
 }
